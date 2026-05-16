@@ -1,0 +1,309 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|solutionrelative:master_floor_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|solutionrelative:master_floor_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\controllers\\materialcalculatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|solutionrelative:master_floor_api\\controllers\\materialcalculatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\models\\partnerproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|solutionrelative:master_floor_api\\models\\partnerproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|solutionrelative:master_floor_api\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\controllers\\partnertypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|solutionrelative:master_floor_api\\controllers\\partnertypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\controllers\\partnerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|solutionrelative:master_floor_api\\controllers\\partnerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\models\\partnerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|solutionrelative:master_floor_api\\models\\partnerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\models\\partnerproducthistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|solutionrelative:master_floor_api\\models\\partnerproducthistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\masterfloor1context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|solutionrelative:master_floor_api\\masterfloor1context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\master_floor_api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|solutionrelative:master_floor_api\\master_floor_api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\models\\productstype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|solutionrelative:master_floor_api\\models\\productstype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\models\\partnertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|solutionrelative:master_floor_api\\models\\partnertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\models\\partner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|solutionrelative:master_floor_api\\models\\partner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\models\\materialtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|solutionrelative:master_floor_api\\models\\materialtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\models\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|solutionrelative:master_floor_api\\models\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|solutionrelative:master_floor_api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\master_floor_api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{69EA85DA-4F0B-4F1B-9B1E-74F1664E572D}|master_floor_api\\master_floor_api.csproj|solutionrelative:master_floor_api\\master_floor_api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PartnerProduct.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Models\\PartnerProduct.cs",
+              "RelativeDocumentMoniker": "master_floor_api\\Models\\PartnerProduct.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Models\\PartnerProduct.cs",
+              "RelativeToolTip": "master_floor_api\\Models\\PartnerProduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T13:45:04.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MaterialCalculatorController.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Controllers\\MaterialCalculatorController.cs",
+              "RelativeDocumentMoniker": "master_floor_api\\Controllers\\MaterialCalculatorController.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Controllers\\MaterialCalculatorController.cs",
+              "RelativeToolTip": "master_floor_api\\Controllers\\MaterialCalculatorController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwDsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T18:51:07.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductsType.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Models\\ProductsType.cs",
+              "RelativeDocumentMoniker": "master_floor_api\\Models\\ProductsType.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Models\\ProductsType.cs",
+              "RelativeToolTip": "master_floor_api\\Models\\ProductsType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T12:41:01.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PartnerType.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Models\\PartnerType.cs",
+              "RelativeDocumentMoniker": "master_floor_api\\Models\\PartnerType.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Models\\PartnerType.cs",
+              "RelativeToolTip": "master_floor_api\\Models\\PartnerType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T13:45:06.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Program.cs",
+              "RelativeDocumentMoniker": "master_floor_api\\Program.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Program.cs",
+              "RelativeToolTip": "master_floor_api\\Program.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAIAwwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T12:32:52.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\appsettings.json",
+              "RelativeDocumentMoniker": "master_floor_api\\appsettings.json",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\appsettings.json",
+              "RelativeToolTip": "master_floor_api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-12T12:14:22.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PartnerDto.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Models\\PartnerDto.cs",
+              "RelativeDocumentMoniker": "master_floor_api\\Models\\PartnerDto.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Models\\PartnerDto.cs",
+              "RelativeToolTip": "master_floor_api\\Models\\PartnerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T12:04:20.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "master_floor_api\\Models\\Product.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Models\\Product.cs",
+              "RelativeToolTip": "master_floor_api\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T13:45:07.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PartnersController.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Controllers\\PartnersController.cs",
+              "RelativeDocumentMoniker": "master_floor_api\\Controllers\\PartnersController.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Controllers\\PartnersController.cs",
+              "RelativeToolTip": "master_floor_api\\Controllers\\PartnersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T12:25:08.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PartnerTypesController.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Controllers\\PartnerTypesController.cs",
+              "RelativeDocumentMoniker": "master_floor_api\\Controllers\\PartnerTypesController.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Controllers\\PartnerTypesController.cs",
+              "RelativeToolTip": "master_floor_api\\Controllers\\PartnerTypesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T12:27:04.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Partner.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Models\\Partner.cs",
+              "RelativeDocumentMoniker": "master_floor_api\\Models\\Partner.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Models\\Partner.cs",
+              "RelativeToolTip": "master_floor_api\\Models\\Partner.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA3wCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T12:29:59.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PartnerProductHistoryDto.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Models\\PartnerProductHistoryDto.cs",
+              "RelativeDocumentMoniker": "master_floor_api\\Models\\PartnerProductHistoryDto.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Models\\PartnerProductHistoryDto.cs",
+              "RelativeToolTip": "master_floor_api\\Models\\PartnerProductHistoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T18:50:04.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MaterialType.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Models\\MaterialType.cs",
+              "RelativeDocumentMoniker": "master_floor_api\\Models\\MaterialType.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Models\\MaterialType.cs",
+              "RelativeToolTip": "master_floor_api\\Models\\MaterialType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T12:30:24.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "master_floor_api.http",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\master_floor_api.http",
+              "RelativeDocumentMoniker": "master_floor_api\\master_floor_api.http",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\master_floor_api.http",
+              "RelativeToolTip": "master_floor_api\\master_floor_api.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-05-12T12:15:20.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MasterFloor1Context.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\MasterFloor1Context.cs",
+              "RelativeDocumentMoniker": "master_floor_api\\MasterFloor1Context.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\MasterFloor1Context.cs",
+              "RelativeToolTip": "master_floor_api\\MasterFloor1Context.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAIwLgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T12:14:07.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Address.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Models\\Address.cs",
+              "RelativeDocumentMoniker": "master_floor_api\\Models\\Address.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Models\\Address.cs",
+              "RelativeToolTip": "master_floor_api\\Models\\Address.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T12:30:22.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "master_floor_api\\Properties\\launchSettings.json",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "master_floor_api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-12T12:40:16.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "master_floor_api.csproj",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\master_floor_api.csproj",
+              "RelativeDocumentMoniker": "master_floor_api\\master_floor_api.csproj",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor_api\\master_floor_api\\master_floor_api.csproj",
+              "RelativeToolTip": "master_floor_api\\master_floor_api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-12T12:29:14.864Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+@master_floor_api_HostAddress = http://localhost:5100
+
+GET {{master_floor_api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

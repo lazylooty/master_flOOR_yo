@@ -1,0 +1,385 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\converters\\edittitleconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|solutionrelative:master_floor\\converters\\edittitleconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|solutionrelative:master_floor\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\viewmodels\\partnereditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|solutionrelative:master_floor\\viewmodels\\partnereditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\views\\partnereditpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|solutionrelative:master_floor\\views\\partnereditpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\views\\partnerhistorypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|solutionrelative:master_floor\\views\\partnerhistorypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|solutionrelative:master_floor\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\viewmodels\\partnerhistoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|solutionrelative:master_floor\\viewmodels\\partnerhistoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|solutionrelative:master_floor\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|solutionrelative:master_floor\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|solutionrelative:master_floor\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|solutionrelative:master_floor\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|solutionrelative:master_floor\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\views\\materialcalculatorpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|solutionrelative:master_floor\\views\\materialcalculatorpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\views\\materialcalculatorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|solutionrelative:master_floor\\views\\materialcalculatorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\views\\partnereditpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|solutionrelative:master_floor\\views\\partnereditpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\models\\materialcalculatormodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|solutionrelative:master_floor\\models\\materialcalculatormodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\views\\materialcalculatorpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|solutionrelative:master_floor\\views\\materialcalculatorpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\views\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|solutionrelative:master_floor\\views\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\views\\partnerhistorypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|solutionrelative:master_floor\\views\\partnerhistorypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\views\\partnerhistorypage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|solutionrelative:master_floor\\views\\partnerhistorypage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\models\\partnerproduucthistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|solutionrelative:master_floor\\models\\partnerproduucthistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|s:\\323\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F7479D-72FA-4F02-B735-7F0E973AA832}|master_floor\\master_floor.csproj|solutionrelative:master_floor\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\AppShell.xaml",
+              "RelativeDocumentMoniker": "master_floor\\AppShell.xaml",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\AppShell.xaml",
+              "RelativeToolTip": "master_floor\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-16T06:55:23.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "master_floor\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "master_floor\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAAwHgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T09:00:38.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PartnerHistoryPage.xaml",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Views\\PartnerHistoryPage.xaml",
+              "RelativeDocumentMoniker": "master_floor\\Views\\PartnerHistoryPage.xaml",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Views\\PartnerHistoryPage.xaml",
+              "RelativeToolTip": "master_floor\\Views\\PartnerHistoryPage.xaml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T20:26:44.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "master_floor\\AppShell.xaml.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\AppShell.xaml.cs*",
+              "RelativeToolTip": "master_floor\\AppShell.xaml.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T18:43:50.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\App.xaml.cs",
+              "RelativeDocumentMoniker": "master_floor\\App.xaml.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\App.xaml.cs",
+              "RelativeToolTip": "master_floor\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T11:06:18.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PartnerHistoryViewModel.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\ViewModels\\PartnerHistoryViewModel.cs",
+              "RelativeDocumentMoniker": "master_floor\\ViewModels\\PartnerHistoryViewModel.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\ViewModels\\PartnerHistoryViewModel.cs",
+              "RelativeToolTip": "master_floor\\ViewModels\\PartnerHistoryViewModel.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAiwIkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T18:56:41.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PartnerEditViewModel.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\ViewModels\\PartnerEditViewModel.cs",
+              "RelativeDocumentMoniker": "master_floor\\ViewModels\\PartnerEditViewModel.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\ViewModels\\PartnerEditViewModel.cs",
+              "RelativeToolTip": "master_floor\\ViewModels\\PartnerEditViewModel.cs",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAiwPwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T20:15:58.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PartnerEditPage.xaml",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Views\\PartnerEditPage.xaml",
+              "RelativeDocumentMoniker": "master_floor\\Views\\PartnerEditPage.xaml",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Views\\PartnerEditPage.xaml",
+              "RelativeToolTip": "master_floor\\Views\\PartnerEditPage.xaml",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAH4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T20:54:26.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Services\\ApiService.cs",
+              "RelativeDocumentMoniker": "master_floor\\Services\\ApiService.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Services\\ApiService.cs",
+              "RelativeToolTip": "master_floor\\Services\\ApiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T20:12:21.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EditTitleConverter.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Converters\\EditTitleConverter.cs",
+              "RelativeDocumentMoniker": "master_floor\\Converters\\EditTitleConverter.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Converters\\EditTitleConverter.cs",
+              "RelativeToolTip": "master_floor\\Converters\\EditTitleConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T08:52:00.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.xaml",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\App.xaml",
+              "RelativeDocumentMoniker": "master_floor\\App.xaml",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\App.xaml",
+              "RelativeToolTip": "master_floor\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-16T06:55:28.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Views\\MainPage.xaml",
+              "RelativeDocumentMoniker": "master_floor\\Views\\MainPage.xaml",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Views\\MainPage.xaml",
+              "RelativeToolTip": "master_floor\\Views\\MainPage.xaml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAFAAAACxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-13T20:24:57.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MaterialCalculatorPage.xaml.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Views\\MaterialCalculatorPage.xaml.cs",
+              "RelativeDocumentMoniker": "master_floor\\Views\\MaterialCalculatorPage.xaml.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Views\\MaterialCalculatorPage.xaml.cs",
+              "RelativeToolTip": "master_floor\\Views\\MaterialCalculatorPage.xaml.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAwwDcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T09:40:54.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MaterialCalculatorPage.xaml",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Views\\MaterialCalculatorPage.xaml",
+              "RelativeDocumentMoniker": "master_floor\\Views\\MaterialCalculatorPage.xaml",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Views\\MaterialCalculatorPage.xaml",
+              "RelativeToolTip": "master_floor\\Views\\MaterialCalculatorPage.xaml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAAkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-15T09:51:52.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MaterialCalculatorModels.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Models\\MaterialCalculatorModels.cs",
+              "RelativeDocumentMoniker": "master_floor\\Models\\MaterialCalculatorModels.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Models\\MaterialCalculatorModels.cs",
+              "RelativeToolTip": "master_floor\\Models\\MaterialCalculatorModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T09:23:37.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PartnerEditPage.xaml.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Views\\PartnerEditPage.xaml.cs",
+              "RelativeDocumentMoniker": "master_floor\\Views\\PartnerEditPage.xaml.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Views\\PartnerEditPage.xaml.cs",
+              "RelativeToolTip": "master_floor\\Views\\PartnerEditPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T20:53:03.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MaterialCalculatorPage.xaml",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Views\\MaterialCalculatorPage.xaml",
+              "RelativeDocumentMoniker": "master_floor\\Views\\MaterialCalculatorPage.xaml",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Views\\MaterialCalculatorPage.xaml",
+              "RelativeToolTip": "master_floor\\Views\\MaterialCalculatorPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-15T09:48:21.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PartnerHistoryPage.xaml.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Views\\PartnerHistoryPage.xaml.cs",
+              "RelativeDocumentMoniker": "master_floor\\Views\\PartnerHistoryPage.xaml.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Views\\PartnerHistoryPage.xaml.cs",
+              "RelativeToolTip": "master_floor\\Views\\PartnerHistoryPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T19:00:37.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PartnerProduuctHistory.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Models\\PartnerProduuctHistory.cs",
+              "RelativeDocumentMoniker": "master_floor\\Models\\PartnerProduuctHistory.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Models\\PartnerProduuctHistory.cs",
+              "RelativeToolTip": "master_floor\\Models\\PartnerProduuctHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T18:54:48.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Views\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "master_floor\\Views\\MainPage.xaml.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Views\\MainPage.xaml.cs",
+              "RelativeToolTip": "master_floor\\Views\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T21:02:13.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PartnerHistoryPage.xaml",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Views\\PartnerHistoryPage.xaml",
+              "RelativeDocumentMoniker": "master_floor\\Views\\PartnerHistoryPage.xaml",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\Views\\PartnerHistoryPage.xaml",
+              "RelativeToolTip": "master_floor\\Views\\PartnerHistoryPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T20:21:32.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "master_floor\\MauiProgram.cs",
+              "ToolTip": "S:\\323\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u04422\\master_floor\\master_floor\\MauiProgram.cs",
+              "RelativeToolTip": "master_floor\\MauiProgram.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T20:27:38.951Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

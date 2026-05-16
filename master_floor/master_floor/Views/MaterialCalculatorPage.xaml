@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="master_floor.Views.MaterialCalculatorPage"
+             Title="Расчет материала"
+             BackgroundColor="#FFFFFF">
+    
+    <ScrollView>
+        <StackLayout Padding="20" Spacing="15">
+            
+            <Label Text="Расчет необходимого количества материала"
+                   FontSize="18"
+                   FontAttributes="Bold"
+                   TextColor="#000000"
+                   HorizontalOptions="Center"
+                   Margin="0,0,0,10"/>
+            
+            <Label Text="Тип продукции*"
+                   FontSize="14"
+                   TextColor="#000000"/>
+            <Picker x:Name="ProductTypePicker" 
+                    Title="Выберите тип продукции"
+                    BackgroundColor="#F5F5F5"/>
+            
+            <Label Text="Тип материала*"
+                   FontSize="14"
+                   TextColor="#000000"/>
+            <Picker x:Name="MaterialTypePicker" 
+                    Title="Выберите тип материала"
+                    BackgroundColor="#F5F5F5"/>
+            
+            <Label Text="Количество продукции (шт.)*"
+                   FontSize="14"
+                   TextColor="#000000"/>
+            <Entry x:Name="QuantityEntry" 
+                   Placeholder="Введите количество"
+                   Keyboard="Numeric"
+                   BackgroundColor="#F5F5F5"/>
+            
+            <Label Text="Ширина продукции (м)*"
+                   FontSize="14"
+                   TextColor="#000000"/>
+            <Entry x:Name="WidthEntry" 
+                   Placeholder="Введите ширину"
+                   Keyboard="Numeric"
+                   BackgroundColor="#F5F5F5"/>
+            
+            <Label Text="Длина продукции (м)*"
+                   FontSize="14"
+                   TextColor="#000000"/>
+            <Entry x:Name="LengthEntry" 
+                   Placeholder="Введите длину"
+                   Keyboard="Numeric"
+                   BackgroundColor="#F5F5F5"/>
+            
+            <Button x:Name="CalculateButton"
+                    Text="Рассчитать"
+                    BackgroundColor="#67BA80"
+                    TextColor="White"
+                    FontSize="16"
+                    FontAttributes="Bold"
+                    CornerRadius="8"
+                    HeightRequest="50"
+                    Margin="0,20,0,10"
+                    Clicked="OnCalculateClicked"/>
+            
+            <Frame x:Name="ResultFrame"
+                   BackgroundColor="#F4E8D3"
+                   CornerRadius="10"
+                   Padding="15"
+                   HasShadow="True"
+                   IsVisible="False">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Результат расчета"
+                           FontSize="16"
+                           FontAttributes="Bold"
+                           TextColor="#000000"
+                           HorizontalOptions="Center"/>
+                    <Label x:Name="ResultLabel"
+                           FontSize="28"
+                           FontAttributes="Bold"
+                           TextColor="#67BA80"
+                           HorizontalOptions="Center"/>
+                    <Label Text="кв. метров материала потребуется"
+                           FontSize="12"
+                           TextColor="#666666"
+                           HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+            
+            <Label Text="* - обязательные поля"
+                   FontSize="10"
+                   TextColor="#999999"
+                   Margin="0,10,0,0"
+                   HorizontalOptions="Center"/>
+            
+            <Button Text="Закрыть"
+                    BackgroundColor="#E74C3C"
+                    TextColor="White"
+                    CornerRadius="8"
+                    HeightRequest="45"
+                    Margin="0,20,0,20"
+
+
+Clicked="OnCloseClicked"/>
+            
+        </StackLayout>
+    </ScrollView>
+</ContentPage>
+
+
+
+

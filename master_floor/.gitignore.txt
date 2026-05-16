@@ -1,0 +1,68 @@
+# ================================
+# .NET / MAUI build output
+# ================================
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ================================
+# Visual Studio / Rider
+# ================================
+.vs/
+.idea/
+*.DotSettings.user
+
+# ================================
+# NuGet
+# ================================
+*.nupkg
+packages/
+**/project.assets.json
+**/project.nuget.cache
+
+# ================================
+# MAUI / Xamarin / Android
+# ================================
+*.apk
+*.aab
+*.dex
+*.keystore
+*.jks
+
+# Android build artifacts
+*.aar
+*.class
+*.so
+
+# iOS / MacCatalyst
+*.app
+*.ipa
+*.dSYM/
+DerivedData/
+build/
+
+# ================================
+# Logs
+# ================================
+*.log
+
+# ================================
+# OS junk
+# ================================
+.DS_Store
+Thumbs.db
+
+# ================================
+# Rider / JetBrains
+# ================================
+*.sln.iml
+
+# ================================
+# Local config / secrets
+# ================================
+appsettings.Development.json
+secrets.json
+*.env
